@@ -30,8 +30,8 @@ Ubuntu 24.04에서 확인했습니다.
 ```bash
 sudo apt install build-essential cmake pkg-config libopencv-dev libtesseract-dev tesseract-ocr-kor
 
-git clone https://github.com/weedain03/final_code.git
-cd final_code
+git clone https://github.com/weedain03/sejultalk.git
+cd sejultalk
 cmake -S . -B build
 cmake --build build
 ctest --test-dir build
